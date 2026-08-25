@@ -1,0 +1,5 @@
+# 核心 GUI（tkinter）為 Python 標準函式庫，通常內建；
+# 若系統缺少，Debian/Ubuntu 需另外安裝：sudo apt install python3-tk
+
+# 選項 B「Whisper 自動辨識字幕」才需要，選項 A（上傳字幕檔）不需要安裝這個：
+openai-whisper
